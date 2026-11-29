@@ -57,7 +57,7 @@ Background for problems 1-3 A (closed) interval of real numbers includes all num
 
 ### AI Usage 
 
-You may NOT use AI for ideation, i.e. to develop a solution approach nor for developing, not for debugging the code. Everything you turn in has to be developed from start to end by you. 
+You may NOT use AI for ideation, i.e. to develop a solution approach nor for developing, nor for debugging the code. Everything you turn in has to be developed from start to end by you. 
 
 
 ### 1 (5 points) 
