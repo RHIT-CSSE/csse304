@@ -58,7 +58,7 @@ you will have to read it carefully.
 
 Grade cutoffs start at the usual ones (e.g. 90+ is an A, etc.)  You must have a passing average on the exams to pass the course.
 
-Please not that the written portion of the exams are closed "book." This means that your only resources is one 8.5x11 sheet of paper with anything handwritten on it. For the programming portion you should use your laptop to write the code. You are not permitted to run any other apps, in particualar, you may not visit the web, except for our moodle site. From our moodle site, you may visit any of the resources directly linked from it, i.e. the class materials, such as found on the schedule page. 
+Please not that the written portion of the exams are closed "book." This means that your only resources is one 8.5x11 sheet of paper with anything handwritten on it. For the programming portion, you should use your laptop to write the code. You are not permitted to run any other apps, in particular, you may not visit the web, except for our Moodle site. From our Moodle site, you may visit any of the resources directly linked from it, i.e. the class materials, such as found on the schedule page. To be on the safe side, you are not permitted to use AI in any way for the exams.  
 
 I will sometimes adjust grades upward or downward due to specific circumstances - if you have a special situation contact me.
 
@@ -91,7 +91,11 @@ if you are having problems!
 
 # Attendance Policy
 
-In accordance with Rose policy—missing 10 days of class is an automatic failure REGARDLESS of how “excused” the absences are.  
+In accordance with Rose policy, missing 8 days of class is an automatic failure REGARDLESS of how “excused” the absences are.  
+
+# AI Use Policy
+
+You may use AI to explain concepts to you, to provide examples, or animations that are helpful to developing an understanding of the course materials. You may not use AI for the ideation of any of the programming assignments, for developing any of the code, or for debugging it. The challenge of the assignments is to develop a solution approach.    
 
 # Academic Integrity and CSSE Integrity Committee Procedures
 
