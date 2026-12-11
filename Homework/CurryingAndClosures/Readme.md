@@ -3,8 +3,6 @@
 
 Individual assignment.  Comments at beginning, before each problem, when you do anything non-obvious. Submit to server (test offline first). Mutation not allowed.
 
-Assignments 6a (problems 1-7) and 6b (problems 8-12) are due on different days.
-
 Reading Assignment: See the schedule page.   Have you been keeping up with the reading?
 
 The first four problems are different than problems on previous assignments, in that I want you to read the EoPL-1 material and do related problems without first discussing the material in class.  Of course, you are allowed to get help from other students, from the TAs, and from me. 
