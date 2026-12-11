@@ -1,8 +1,6 @@
-## Assignment 6
+## Assignment 7
 
 Individual assignment.  Comments at beginning, before each problem, when you do anything non-obvious. Submit to server (test offline first). Mutation not allowed.
-
-Assignments 6a (problems 1-7) and 6b (problems 8-12) are due on different days.
 
 Reading Assignment: See the schedule page.   Have you been keeping up with the reading?
 
