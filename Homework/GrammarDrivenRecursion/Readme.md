@@ -2,15 +2,7 @@
 
 ### AI Usage
 
-For this assignment, you may use AI in one specific way.
-
-1.  If you get stuck on 1 problem / problem set, you may use AI to help you.
-
-2.  By help - you can ask AI to explain approach to problems, to help
-    you debug your code.  You may not use AI to write your code.
-    
-3.  You must note in comments that you used AI for the problem you
-    used it, and what prompts you used.
+You may NOT use AI for ideation, i.e. to develop a solution approach nor for developing, not for debugging the code. Everything you turn in has to be developed from start to end by you. As mentioned above you may seek help from your instructor and the TAs.
 
 ## Q1 (50 points)
 
@@ -26,8 +18,8 @@ These s-list procedures have a lot in common with the s-list procedures that we 
 
       (slist-map symbol? '((a (()) b) c () (d e)))        ->  ((#t (()) #t) #t () (#t #t))
                 (slist-map (lambda (x) 
-                    (let ([s (symbol→string x)]) 
-                           (string→symbol (string-append s s)))) 
+                    (let ([s (symbol->string x)]) 
+                           (string->symbol (string-append s s)))) 
                   '((b (c) d) e ((a)) () e))               ->      ((bb (cc) dd) ee ((aa)) () ee)
 
 (b)	(slist-reverse slist) reverses slist and all of its sublists.
