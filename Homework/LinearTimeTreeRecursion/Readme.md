@@ -98,8 +98,8 @@ These s-list procedures have a lot in common with the s-list procedures that we 
 
       (slist-map symbol? '((a (()) b) c () (d e)))        ->  ((#t (()) #t) #t () (#t #t))
                 (slist-map (lambda (x) 
-                    (let ([s (symbol→string x)]) 
-                           (string→symbol (string-append s s)))) 
+                    (let ([s (symbol->string x)]) 
+                           (string->symbol (string-append s s)))) 
                   '((b (c) d) e ((a)) () e))               ->      ((bb (cc) dd) ee ((aa)) () ee)
 
 (b)	(slist-reverse slist) reverses slist and all of its sublists.
